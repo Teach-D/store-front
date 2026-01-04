@@ -1,70 +1,53 @@
-# Getting Started with Create React App
+# 🛍️ STORE - 쇼핑몰 Frontend Project
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 프로젝트 개요
 
-## Available Scripts
+**STORE**는 Spring Boot 기반 REST API 서버와 연동되는 프론트엔드 쇼핑몰 웹 애플리케이션
 
-In the project directory, you can run:
 
-### `npm start`
+- **프로젝트 기간**: 2024.06
+- **개발 인원**: 1인
+- **배포 URL**: `http://localhost:3000` (개발 환경)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 주요 기능
 
-### `npm test`
+| 기능 | API 엔드포인트 | HTTP 메서드 | 설명 |
+|------|---------------|------------|------|
+| 회원가입 | `/members/signup` | POST | 이메일, 비밀번호, 이름 검증 |
+| 로그인 | `/members/login` | POST | JWT 토큰 발급 및 저장 |
+| 사용자 정보 조회 | `/members/info` | GET | Bearer 토큰 인증 |
+| 상품 목록 조회 | `/products` | GET | 카테고리별 필터링 |
+| 상품 상세 조회 | `/products/{id}` | GET | 이미지, 설명, 재고 표시 |
+| 상품 등록 | `/products` | POST | Multipart 이미지 업로드 |
+| 카테고리 등록 | `/categories` | POST | 관리자 기능 |
+| 장바구니 추가 | `/cart/add/{productId}` | POST | 수량 선택 |
+| 장바구니 조회 | `/cart` | GET | 담긴 상품 목록 |
+| 배송지 등록 | `/deliveries/add` | POST | 주소, 연락처 입력 |
+| 주문 내역 조회 | `/orders` | GET | 날짜 포맷팅 (YYYYMMDD → YYYY.MM.DD) |
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 시연 화면
 
-### `npm run build`
+### 회원가입
+<img src="images/signup.png" alt="dd"/>
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 로그인
+<img src="images/signin.png" alt="dd"/>
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 카테고리 추가
+<img src="images/add-category.png" alt="dd"/>
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 상품 추가
+<img src="images/add-product.png" alt="dd"/>
 
-### `npm run eject`
+### 상품 목록 조회
+<img src="images/product-list.png" alt="dd"/>
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 상품 상세 조회
+<img src="images/product.png" alt="dd"/>
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### 장바구니 조회
+<img src="images/cart.png" alt="dd"/>
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### 주문 내역 조회
+<img src="images/order.png" alt="dd"/>
